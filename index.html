@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-audience="business">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lucas Turuta — Engenharia Backend, Automação e IA</title>
-  <meta name="description" content="Portfólio de Lucas Turuta (Turut4): sistemas backend em Go, Python e NestJS, aplicativos Flutter, automação e engenharia aplicada com IA.">
-  <meta property="og:title" content="Lucas Turuta — Engenharia Backend, Automação e IA">
-  <meta property="og:description" content="Projetos como DENTISTOK, Garagem, Alternativa, ragas_bloom, lazy_auth e bento.com. Fluxo com KDE Plasma, Zed e engenharia guiada por especificação.">
+  <title>Lucas Turuta — Sistemas sob medida, Automação e IA</title>
+  <meta name="description" content="Portfólio de Lucas Turuta (Turut4): aplicativos, sistemas backend, automações e inteligência artificial aplicada para negócios reais.">
+  <meta property="og:title" content="Lucas Turuta — Sistemas sob medida, Automação e IA">
+  <meta property="og:description" content="Projetos como DENTISTOK, Garagem, Alternativa e ragas_bloom, apresentados em linguagem clara para negócios e em detalhes técnicos.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://avatars.githubusercontent.com/u/167714520?v=4">
   <meta name="theme-color" content="#110F18">
@@ -43,9 +43,15 @@
         <a href="#contato">Contato</a>
       </nav>
 
-      <div class="top-external">
-        <a href="https://github.com/Turut4" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://www.linkedin.com/in/lucas-turuta" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <div class="topbar-right">
+        <div class="audience-switch" role="group" aria-label="Modo de leitura">
+          <button type="button" class="audience-btn" data-set-audience="business" aria-pressed="true">Linguagem simples</button>
+          <button type="button" class="audience-btn" data-set-audience="tech" aria-pressed="false">Visão técnica</button>
+        </div>
+        <div class="top-external">
+          <a href="https://github.com/Turut4" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/lucas-turuta" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
       </div>
     </div>
   </header>
@@ -59,16 +65,25 @@
             <span class="status-dot" aria-hidden="true"></span>
             <span>Aberto a oportunidades</span>
           </p>
-          <h1>Sistemas backend, automação e engenharia aplicada com IA.</h1>
-          <p class="lead">
+          <h1 class="copy-business">Transformo rotinas manuais em aplicativos, sistemas e automações confiáveis.</h1>
+          <h1 class="copy-tech">Sistemas backend, automação e engenharia aplicada com IA.</h1>
+          <p class="lead copy-business">
+            Sou Lucas Turuta, desenvolvedor de software e estudante de Sistemas de Informação. Crio aplicativos de celular, sistemas web para empresas e automações com inteligência artificial que eliminam planilhas, aceleram o atendimento ao cliente e organizam operações do dia a dia.
+          </p>
+          <p class="lead copy-tech">
             Sou Lucas Turuta, estudante de Sistemas de Informação e pesquisador de Iniciação Científica em NLP e RAG. Projeto APIs em Go e NestJS, aplicativos em Flutter, microserviços Python com OCR e automações web no Linux (KDE Plasma) e Zed — usando IA com especificação clara, testes reais e revisão rigorosa.
           </p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#projetos">Explorar projetos</a>
             <a class="btn btn-secondary" href="#contato">Enviar mensagem</a>
           </div>
-          <p class="hero-hint">Mova o cursor ou arraste para navegar pelo cyberspace 3D</p>
+          <p class="hero-hint">Passe o cursor ou clique nas torres 3D para explorar cada tecnologia</p>
         </div>
+
+        <aside id="hero-hud" class="hero-hud" aria-live="polite">
+          <p class="hud-label" id="hud-title">Cyberspace interativo</p>
+          <p class="hud-desc" id="hud-desc">Clique ou aponte para uma torre 3D (como GO::API, OCR::ONNX ou RAG::NLP) para ver o que ela resolve.</p>
+        </aside>
       </div>
     </section>
 
@@ -76,150 +91,264 @@
       <div class="section-head">
         <div>
           <h2>Projetos</h2>
-          <p class="section-intro">
+          <p class="section-intro copy-business">
+            Exemplos reais de aplicativos, sistemas e automações que desenvolvi. Clique em "Ver como funciona" para abrir o passo a passo visual de cada projeto.
+          </p>
+          <p class="section-intro copy-tech">
             Sistemas em desenvolvimento ativo e repositórios públicos em <a href="https://github.com/Turut4" target="_blank" rel="noopener noreferrer">github.com/Turut4</a>, organizados por impacto arquitetural.
           </p>
         </div>
         <p id="project-count" class="project-count" aria-live="polite">8 projetos exibidos</p>
       </div>
 
-      <div class="filter-bar" role="group" aria-label="Filtrar projetos por área">
-        <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Todos</button>
-        <button type="button" class="filter-btn" data-filter="backend" aria-pressed="false">Backend &amp; Sistemas</button>
-        <button type="button" class="filter-btn" data-filter="ia" aria-pressed="false">IA &amp; Automação</button>
-        <button type="button" class="filter-btn" data-filter="fullstack" aria-pressed="false">Full-Stack &amp; Mobile</button>
+      <div class="projects-toolbar">
+        <div class="filter-bar" role="group" aria-label="Filtrar projetos por área">
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Todos</button>
+          <button type="button" class="filter-btn" data-filter="backend" aria-pressed="false">Backend &amp; Sistemas</button>
+          <button type="button" class="filter-btn" data-filter="ia" aria-pressed="false">IA &amp; Automação</button>
+          <button type="button" class="filter-btn" data-filter="fullstack" aria-pressed="false">Full-Stack &amp; Mobile</button>
+        </div>
+
+        <div class="audience-switch audience-switch-inline" role="group" aria-label="Alternar tipo de descrição dos projetos">
+          <button type="button" class="audience-btn" data-set-audience="business" aria-pressed="true">Linguagem simples</button>
+          <button type="button" class="audience-btn" data-set-audience="tech" aria-pressed="false">Visão técnica</button>
+        </div>
       </div>
 
       <div class="project-layer" data-layer="featured">
         <h3 class="layer-title">Em destaque</h3>
         <div class="featured-grid">
-          <article class="featured-card" data-categories="backend fullstack">
-            <div class="project-meta">
-              <span class="repo-slug">dentistok</span>
-              <span class="project-year">2026</span>
+          <article class="featured-card" data-categories="backend fullstack" data-project-id="dentistok">
+            <div class="card-media">
+              <img
+                src="assets/dentistok.jpg"
+                alt="Ilustração do aplicativo DENTISTOK para gestão de estoque e pedidos odontológicos"
+                width="640"
+                height="360"
+                loading="lazy"
+              >
             </div>
-            <h4>DENTISTOK</h4>
-            <p class="project-summary">
-              Plataforma B2B e gestão de estoque para consultórios odontológicos, cobrindo scanner de produtos, listas de compras, cotações e pedidos.
-            </p>
-            <dl class="decision-list">
-              <div>
-                <dt>Backend</dt>
-                <dd>API HTTP em Go 1.26 (chi/v5, pgx/v5, zap, golang-migrate), PostgreSQL 16 com extensão pg_trgm, autenticação JWT e homologação isolada em Docker.</dd>
+            <div class="card-body">
+              <div class="project-meta">
+                <span class="repo-slug">dentistok</span>
+                <span class="project-year">2026</span>
               </div>
-              <div>
-                <dt>Mobile &amp; Web</dt>
-                <dd>App Flutter (Android/iOS) com leitura offline de snapshots e confirmação síncrona na API, além de landing page Vite/React servida pelo backend.</dd>
+              <h4>DENTISTOK</h4>
+              <p class="project-summary copy-business">
+                Aplicativo para clínicas odontológicas controlarem o estoque pelo celular, escanearem produtos na hora e compararem cotações de fornecedores sem depender de planilhas.
+              </p>
+              <p class="project-summary copy-tech">
+                Plataforma B2B e gestão de estoque para consultórios odontológicos, cobrindo scanner de produtos, listas de compras, cotações e pedidos.
+              </p>
+              <dl class="decision-list copy-business">
+                <div>
+                  <dt>O que resolve</dt>
+                  <dd>Evita falta de insumos no consultório e reduz o tempo gasto montando listas de compras e pedindo orçamentos manualmente.</dd>
+                </div>
+                <div>
+                  <dt>Como o cliente usa</dt>
+                  <dd>Funciona no celular (Android e iOS) mesmo com internet instável na consulta do estoque, sincronizando pedidos com segurança.</dd>
+                </div>
+              </dl>
+              <dl class="decision-list copy-tech">
+                <div>
+                  <dt>Backend</dt>
+                  <dd>API HTTP em Go 1.26 (chi/v5, pgx/v5, zap, golang-migrate), PostgreSQL 16 com extensão pg_trgm, autenticação JWT e homologação isolada em Docker.</dd>
+                </div>
+                <div>
+                  <dt>Mobile &amp; Web</dt>
+                  <dd>App Flutter (Android/iOS) com leitura offline de snapshots e confirmação síncrona na API, além de landing page Vite/React servida pelo backend.</dd>
+                </div>
+              </dl>
+              <div class="project-footer">
+                <ul class="tech-list" aria-label="Tecnologias utilizadas">
+                  <li>Go 1.26</li>
+                  <li>PostgreSQL 16</li>
+                  <li>Flutter</li>
+                  <li>React</li>
+                  <li>Docker</li>
+                </ul>
+                <div class="card-actions">
+                  <button type="button" class="btn-link" data-open-modal="dentistok">Ver como funciona</button>
+                  <span class="repo-status">Produto em desenvolvimento</span>
+                </div>
               </div>
-            </dl>
-            <div class="project-footer">
-              <ul class="tech-list" aria-label="Tecnologias utilizadas">
-                <li>Go 1.26</li>
-                <li>PostgreSQL 16</li>
-                <li>Flutter</li>
-                <li>React</li>
-                <li>Docker</li>
-                <li>JWT</li>
-              </ul>
-              <span class="repo-status">Produto em desenvolvimento</span>
-            </div>
-          </article>
-
-          <article class="featured-card" data-categories="backend ia fullstack">
-            <div class="project-meta">
-              <span class="repo-slug">garagem</span>
-              <span class="project-year">2026</span>
-            </div>
-            <h4>Garagem</h4>
-            <p class="project-summary">
-              Sistema completo de estoque, catálogo público server-side, atendimento via WhatsApp e classificação de veículos por foto para loja automotiva.
-            </p>
-            <dl class="decision-list">
-              <div>
-                <dt>Core &amp; WhatsApp</dt>
-                <dd>API em Go (chi, pgx, argon2id, JWT + refresh rotativo), webhook assinado HMAC da WhatsApp Cloud API com inbox no app Flutter e entrega via outbox/worker.</dd>
-              </div>
-              <div>
-                <dt>Visão computacional</dt>
-                <dd>Microserviço Python (FastAPI) que classifica fotos de veículos com LLM multimodal e lê placas localmente via RapidOCR/ONNX em jobs assíncronos.</dd>
-              </div>
-            </dl>
-            <div class="project-footer">
-              <ul class="tech-list" aria-label="Tecnologias utilizadas">
-                <li>Go</li>
-                <li>Flutter</li>
-                <li>Python</li>
-                <li>FastAPI</li>
-                <li>RapidOCR</li>
-                <li>PostgreSQL</li>
-                <li>WhatsApp API</li>
-              </ul>
-              <span class="repo-status">Projeto privado</span>
             </div>
           </article>
 
-          <article class="featured-card" data-categories="backend fullstack">
-            <div class="project-meta">
-              <span class="repo-slug">alternativa</span>
-              <span class="project-year">2026</span>
+          <article class="featured-card" data-categories="backend ia fullstack" data-project-id="garagem">
+            <div class="card-media">
+              <img
+                src="assets/garagem.jpg"
+                alt="Ilustração do sistema Garagem com catálogo de veículos e reconhecimento visual por IA"
+                width="640"
+                height="360"
+                loading="lazy"
+              >
             </div>
-            <h4>Alternativa</h4>
-            <p class="project-summary">
-              Núcleo SaaS multi-tenant para pequenos e médios negócios com monorepo pnpm, três processos (API, worker e web) e módulos de segmento desacoplados.
-            </p>
-            <dl class="decision-list">
-              <div>
-                <dt>Arquitetura</dt>
-                <dd>Monorepo TypeScript com pacotes @alternativa/core e módulos verticais, NestJS 11 na API, Next.js 15 + React 19 no web, Zod, Redis (ioredis) e rate limit por tenant.</dd>
+            <div class="card-body">
+              <div class="project-meta">
+                <span class="repo-slug">garagem</span>
+                <span class="project-year">2026</span>
               </div>
-              <div>
-                <dt>Qualidade</dt>
-                <dd>Migrações com Drizzle Kit e testes automatizados com Vitest, Supertest e Testcontainers em Docker.</dd>
+              <h4>Garagem</h4>
+              <p class="project-summary copy-business">
+                Sistema para loja de carros cadastrar veículos apenas tirando fotos: a IA identifica modelo, cor e placa automaticamente, publica no site da loja e centraliza o WhatsApp dos interessados.
+              </p>
+              <p class="project-summary copy-tech">
+                Sistema completo de estoque, catálogo público server-side, atendimento via WhatsApp e classificação de veículos por foto para loja automotiva.
+              </p>
+              <dl class="decision-list copy-business">
+                <div>
+                  <dt>O que resolve</dt>
+                  <dd>Acaba com o cadastro lento de carro por carro e evita perder clientes espalhados em vários celulares no WhatsApp.</dd>
+                </div>
+                <div>
+                  <dt>IA com controle humano</dt>
+                  <dd>O sistema sugere os dados do veículo pelas fotos, mas o vendedor sempre revisa e confirma antes de o anúncio ir ao ar.</dd>
+                </div>
+              </dl>
+              <dl class="decision-list copy-tech">
+                <div>
+                  <dt>Core &amp; WhatsApp</dt>
+                  <dd>API em Go (chi, pgx, argon2id, JWT + refresh rotativo), webhook assinado HMAC da WhatsApp Cloud API com inbox no app Flutter e entrega via outbox/worker.</dd>
+                </div>
+                <div>
+                  <dt>Visão computacional</dt>
+                  <dd>Microserviço Python (FastAPI) que classifica fotos de veículos com LLM multimodal e lê placas localmente via RapidOCR/ONNX em jobs assíncronos.</dd>
+                </div>
+              </dl>
+              <div class="project-footer">
+                <ul class="tech-list" aria-label="Tecnologias utilizadas">
+                  <li>Go</li>
+                  <li>Flutter</li>
+                  <li>Python</li>
+                  <li>FastAPI</li>
+                  <li>RapidOCR</li>
+                  <li>WhatsApp API</li>
+                </ul>
+                <div class="card-actions">
+                  <button type="button" class="btn-link" data-open-modal="garagem">Ver como funciona</button>
+                  <span class="repo-status">Projeto privado</span>
+                </div>
               </div>
-            </dl>
-            <div class="project-footer">
-              <ul class="tech-list" aria-label="Tecnologias utilizadas">
-                <li>TypeScript</li>
-                <li>NestJS 11</li>
-                <li>Next.js 15</li>
-                <li>PostgreSQL</li>
-                <li>Redis</li>
-                <li>Drizzle</li>
-                <li>Testcontainers</li>
-              </ul>
-              <span class="repo-status">Projeto privado</span>
             </div>
           </article>
 
-          <article class="featured-card" data-categories="ia">
-            <div class="project-meta">
-              <span class="repo-slug">Turut4/ragas_bloom</span>
-              <span class="project-year">2026</span>
+          <article class="featured-card" data-categories="backend fullstack" data-project-id="alternativa">
+            <div class="card-media">
+              <img
+                src="assets/alternativa.jpg"
+                alt="Ilustração da plataforma multi-empresas Alternativa"
+                width="640"
+                height="360"
+                loading="lazy"
+              >
             </div>
-            <h4>ragas_bloom</h4>
-            <p class="project-summary">
-              Projeto de Iniciação Científica com esteira de NLP e IA Generativa em Clean Architecture para classificar e avaliar questões históricas do ENADE (2011–2021).
-            </p>
-            <dl class="decision-list">
-              <div>
-                <dt>Arquitetura</dt>
-                <dd>Separação estrita entre entidades de domínio puras, casos de uso, adaptadores (LangChain, Ragas, pdfplumber) e interface CLI.</dd>
+            <div class="card-body">
+              <div class="project-meta">
+                <span class="repo-slug">alternativa</span>
+                <span class="project-year">2026</span>
               </div>
-              <div>
-                <dt>Avaliação</dt>
-                <dd>Classificação cognitiva pela Taxonomia de Bloom revisada e simulação RAG avaliada por Faithfulness, Answer Relevance e Context Precision com contingência heurística.</dd>
+              <h4>Alternativa</h4>
+              <p class="project-summary copy-business">
+                Plataforma base preparada para atender várias pequenas e médias empresas (como barbearias e comércios) com módulos próprios, mantendo os dados de cada negócio totalmente isolados.
+              </p>
+              <p class="project-summary copy-tech">
+                Núcleo SaaS multi-tenant para pequenos e médios negócios com monorepo pnpm, três processos (API, worker e web) e módulos de segmento desacoplados.
+              </p>
+              <dl class="decision-list copy-business">
+                <div>
+                  <dt>O que resolve</dt>
+                  <dd>Permite lançar novos sistemas sob medida muito mais rápido, reaproveitando login, permissões, painel web e segurança já testados.</dd>
+                </div>
+                <div>
+                  <dt>Confiabilidade</dt>
+                  <dd>Cada empresa tem seu espaço protegido e toda atualização passa por testes automáticos antes de chegar aos usuários.</dd>
+                </div>
+              </dl>
+              <dl class="decision-list copy-tech">
+                <div>
+                  <dt>Arquitetura</dt>
+                  <dd>Monorepo TypeScript com pacotes @alternativa/core e módulos verticais, NestJS 11 na API, Next.js 15 + React 19 no web, Zod, Redis (ioredis) e rate limit por tenant.</dd>
+                </div>
+                <div>
+                  <dt>Qualidade</dt>
+                  <dd>Migrações com Drizzle Kit e testes automatizados com Vitest, Supertest e Testcontainers em Docker.</dd>
+                </div>
+              </dl>
+              <div class="project-footer">
+                <ul class="tech-list" aria-label="Tecnologias utilizadas">
+                  <li>TypeScript</li>
+                  <li>NestJS 11</li>
+                  <li>Next.js 15</li>
+                  <li>PostgreSQL</li>
+                  <li>Redis</li>
+                  <li>Testcontainers</li>
+                </ul>
+                <div class="card-actions">
+                  <button type="button" class="btn-link" data-open-modal="alternativa">Ver como funciona</button>
+                  <span class="repo-status">Projeto privado</span>
+                </div>
               </div>
-            </dl>
-            <div class="project-footer">
-              <ul class="tech-list" aria-label="Tecnologias utilizadas">
-                <li>Python</li>
-                <li>Clean Architecture</li>
-                <li>LangChain</li>
-                <li>Ragas</li>
-                <li>RAG</li>
-                <li>NLP</li>
-              </ul>
-              <a class="repo-link" href="https://github.com/Turut4/ragas_bloom" target="_blank" rel="noopener noreferrer">Repositório</a>
+            </div>
+          </article>
+
+          <article class="featured-card" data-categories="ia" data-project-id="ragas-bloom">
+            <div class="card-media">
+              <img
+                src="assets/ragas-bloom.jpg"
+                alt="Ilustração científica do projeto ragas_bloom sobre taxonomia de Bloom e avaliação de IA"
+                width="640"
+                height="360"
+                loading="lazy"
+              >
+            </div>
+            <div class="card-body">
+              <div class="project-meta">
+                <span class="repo-slug">Turut4/ragas_bloom</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h4>ragas_bloom</h4>
+              <p class="project-summary copy-business">
+                Projeto de pesquisa universitária que lê provas oficiais antigas em PDF, classifica cada questão por nível de raciocínio e mede com dados reais se a inteligência artificial responde sem inventar fatos.
+              </p>
+              <p class="project-summary copy-tech">
+                Projeto de Iniciação Científica com esteira de NLP e IA Generativa em Clean Architecture para classificar e avaliar questões históricas do ENADE (2011–2021).
+              </p>
+              <dl class="decision-list copy-business">
+                <div>
+                  <dt>O que resolve</dt>
+                  <dd>Ajuda professores e pesquisadores a entender o nível cognitivo das provas e comprova quando uma resposta de IA é realmente fiel ao material base.</dd>
+                </div>
+                <div>
+                  <dt>Segurança contra falhas</dt>
+                  <dd>Mesmo sem acesso a um modelo externo, o sistema conta com um plano de contingência local para continuar analisando os dados.</dd>
+                </div>
+              </dl>
+              <dl class="decision-list copy-tech">
+                <div>
+                  <dt>Arquitetura</dt>
+                  <dd>Separação estrita entre entidades de domínio puras, casos de uso, adaptadores (LangChain, Ragas, pdfplumber) e interface CLI.</dd>
+                </div>
+                <div>
+                  <dt>Avaliação</dt>
+                  <dd>Classificação cognitiva pela Taxonomia de Bloom revisada e simulação RAG avaliada por Faithfulness, Answer Relevance e Context Precision com contingência heurística.</dd>
+                </div>
+              </dl>
+              <div class="project-footer">
+                <ul class="tech-list" aria-label="Tecnologias utilizadas">
+                  <li>Python</li>
+                  <li>Clean Architecture</li>
+                  <li>LangChain</li>
+                  <li>Ragas</li>
+                  <li>RAG</li>
+                </ul>
+                <div class="card-actions">
+                  <button type="button" class="btn-link" data-open-modal="ragas-bloom">Ver como funciona</button>
+                  <a class="repo-link" href="https://github.com/Turut4/ragas_bloom" target="_blank" rel="noopener noreferrer">Repositório</a>
+                </div>
+              </div>
             </div>
           </article>
         </div>
@@ -235,7 +364,10 @@
             </div>
             <div class="spec-body">
               <h4><a href="https://github.com/Turut4/lazy_auth" target="_blank" rel="noopener noreferrer">lazy_auth</a></h4>
-              <p>
+              <p class="copy-business">
+                Serviço dedicado para cuidar de cadastro, login e proteção de contas de usuários com segurança avançada, pronto para ser conectado a qualquer aplicativo ou site.
+              </p>
+              <p class="copy-tech">
                 Microserviço de autenticação em Go com tokens JWT assimétricos (RS256), roteamento Chi, PostgreSQL, logs estruturados com Zap, suporte a CORS e middlewares de resiliência em Docker Compose.
               </p>
               <ul class="tech-list" aria-label="Tecnologias utilizadas">
@@ -256,7 +388,10 @@
             </div>
             <div class="spec-body">
               <h4><a href="https://github.com/Turut4/GradeFlow" target="_blank" rel="noopener noreferrer">GradeFlow</a></h4>
-              <p>
+              <p class="copy-business">
+                Plataforma criada para poupar horas dos professores: lê fotos ou PDFs de provas respondidas, corrige automaticamente comparando com o gabarito e lança as notas no sistema escolar.
+              </p>
+              <p class="copy-tech">
                 Plataforma SaaS para correção automatizada de provas escolares com pré-processamento OpenCV, OCR (Tesseract / Cloud Vision) e lançamento no SIAP. API em Go, microserviço OCR em Python (FastAPI), interface React + TypeScript, PostgreSQL, Redis e Docker.
               </p>
               <ul class="tech-list" aria-label="Tecnologias utilizadas">
@@ -278,7 +413,10 @@
             </div>
             <div class="spec-body">
               <h4>Auto-Centi</h4>
-              <p>
+              <p class="copy-business">
+                Robô que preenche e emite notas fiscais de serviço no portal da prefeitura e já baixa o boleto do imposto automaticamente — sempre gerando um rascunho de conferência antes de emitir de verdade.
+              </p>
+              <p class="copy-tech">
                 Automação em Python 3.13 e Playwright para emissão de Notas Fiscais de Serviço Avulsas (NFSA-e), consulta de histórico e download automático de guias tributárias (DAM) em portal municipal, com modo rascunho seguro por padrão antes da transmissão oficial.
               </p>
               <ul class="tech-list" aria-label="Tecnologias utilizadas">
@@ -298,7 +436,10 @@
             </div>
             <div class="spec-body">
               <h4><a href="https://github.com/Turut4/bento.com" target="_blank" rel="noopener noreferrer">bento.com</a></h4>
-              <p>
+              <p class="copy-business">
+                Site rápido de receitas culinárias com cadastro completo de ingredientes, busca e edição em tempo real, pensado para abrir instantaneamente no celular ou computador.
+              </p>
+              <p class="copy-tech">
                 Aplicação web e API REST de receitas construída na stack GOTH (Go templates, HTMX e TailwindCSS) com roteamento Chi, PostgreSQL, logs estruturados com Zap, seeds via Makefile e live reload com Air.
               </p>
               <ul class="tech-list" aria-label="Tecnologias utilizadas">
@@ -319,23 +460,23 @@
         <ul class="archive-list">
           <li>
             <a class="repo-slug" href="https://github.com/Turut4/chronos-todo" target="_blank" rel="noopener noreferrer">chronos-todo</a>
-            <span>Gerenciador de tarefas em interface de terminal (TUI) escrito em Rust para uso direto no teclado.</span>
+            <span>Organizador rápido de tarefas direto no terminal, escrito em Rust para produtividade no teclado.</span>
           </li>
           <li>
             <a class="repo-slug" href="https://github.com/Turut4/crate" target="_blank" rel="noopener noreferrer">crate</a>
-            <span>Aplicativo mobile de inventário e estoque em Flutter com persistência local em Isar Database e Provider.</span>
+            <span>Aplicativo de celular para controle de estoque local rápido em Flutter.</span>
           </li>
           <li>
             <a class="repo-slug" href="https://github.com/Turut4/ecommerce-fullstack-compass" target="_blank" rel="noopener noreferrer">ecommerce-fullstack-compass</a>
-            <span>E-commerce full-stack com API NestJS, frontend React + Vite, PostgreSQL e Docker Compose.</span>
+            <span>Loja virtual completa (site + servidor + banco de dados) pronta para rodar em containers.</span>
           </li>
           <li>
             <a class="repo-slug" href="https://github.com/Turut4/prova_programacao_web" target="_blank" rel="noopener noreferrer">prova_programacao_web</a>
-            <span>Sistema web de gestão de clientes em ASP.NET Core MVC (C#) com autenticação por cookies e validação de CPF/CNPJ.</span>
+            <span>Sistema web de cadastro de clientes com login seguro, validação de CPF/CNPJ e busca de cidades.</span>
           </li>
           <li>
             <a class="repo-slug" href="https://github.com/Turut4/RoboSumo" target="_blank" rel="noopener noreferrer">RoboSumo</a>
-            <span>Firmware embarcado em C++ (Arduino) para robô de sumô autônomo com sensores ultrassônico e infravermelho.</span>
+            <span>Programação de robô autônomo em Arduino com sensores de distância e detecção de borda.</span>
           </li>
         </ul>
       </div>
@@ -343,36 +484,51 @@
 
     <section id="ia-filosofia" class="section container">
       <h2>Engenharia com IA &amp; Filosofia</h2>
-      <p class="section-intro">
-        Uso inteligência artificial como alavanca de engenharia sob especificação e testes — nunca no piloto automático — e projeto sistemas para serem fáceis de auditar, testar e manter.
+      <p class="section-intro copy-business">
+        Uso inteligência artificial para entregar software mais rápido sem abrir mão de qualidade: todo passo começa com um plano claro, passa por testes automáticos e revisão humana antes de ir ao ar. Clique nas etapas abaixo para explorar.
+      </p>
+      <p class="section-intro copy-tech">
+        Uso inteligência artificial como alavanca de engenharia sob especificação e testes — nunca no piloto automático — e projeto sistemas para serem fáceis de auditar, testar e manter. Clique nos estágios do fluxo para destacar os princípios correspondentes.
       </p>
 
       <div class="pipeline-stage">
         <canvas id="ai-canvas" class="ai-canvas" aria-hidden="true"></canvas>
-        <p class="sr-only">Fluxo de trabalho em quatro etapas: Especificação, IA com Zed, Testes reais, e Revisão e Produção.</p>
+        <p class="sr-only">Fluxo de trabalho interativo em quatro etapas: Especificação, IA com Zed, Testes reais, e Revisão e Produção.</p>
       </div>
 
       <div class="ai-philosophy-grid">
         <div class="ai-column">
-          <h3>Como uso IA em engenharia</h3>
+          <h3>Como uso IA no dia a dia</h3>
           <div class="ai-cards">
             <article class="ai-card" data-stage="0" tabindex="0">
-              <h4>Desenvolvimento guiado por especificação</h4>
-              <p>
+              <h4 class="copy-business">Planejamento claro antes de começar</h4>
+              <h4 class="copy-tech">Desenvolvimento guiado por especificação</h4>
+              <p class="copy-business">
+                Em vez de sair programando no escuro, descrevo primeiro exatamente o que o negócio precisa. Assim a IA acelera a construção e os ajustes sem gerar bagunça nem surpresas caras no futuro.
+              </p>
+              <p class="copy-tech">
                 Antes de gerar código, escrevo contratos de API, invariantes de banco e planos de execução. No Zed, agentes trabalham com contexto delimitado para acelerar entregas, refatorações e cobertura de testes sem perder coerência arquitetural.
               </p>
             </article>
 
             <article class="ai-card" data-stage="2" tabindex="0">
-              <h4>Validação determinística e segurança</h4>
-              <p>
+              <h4 class="copy-business">Revisão humana e testes automáticos</h4>
+              <h4 class="copy-tech">Validação determinística e segurança</h4>
+              <p class="copy-business">
+                Nada vai para o cliente sem conferência. Todo código passa por checagens automáticas e revisão manual para proteger dados sensíveis e garantir que o sistema não quebre em produção.
+              </p>
+              <p class="copy-tech">
                 Código gerado por IA só avança depois de revisão humana linha a linha, checagem de tipos e testes automatizados em ambiente real (go test, Vitest, Testcontainers e flutter test), protegendo regras de negócio e dados sensíveis.
               </p>
             </article>
 
             <article class="ai-card" data-stage="3" tabindex="0">
-              <h4>IA integrada a produtos e métricas</h4>
-              <p>
+              <h4 class="copy-business">IA que gera resultado real no produto</h4>
+              <h4 class="copy-tech">IA integrada a produtos e métricas</h4>
+              <p class="copy-business">
+                Além de usar IA para trabalhar melhor, coloco IA dentro dos sistemas — como ler placas e identificar carros por foto no Garagem, sempre deixando a palavra final com a equipe humana.
+              </p>
+              <p class="copy-tech">
                 Construo sistemas que consomem modelos com responsabilidade: avaliação quantitativa de pipelines RAG com Ragas em Clean Architecture (ragas_bloom) e classificação multimodal combinada a RapidOCR local com confirmação humana no Garagem.
               </p>
             </article>
@@ -380,23 +536,27 @@
         </div>
 
         <div class="philosophy-column">
-          <h3>Filosofia de engenharia</h3>
+          <h3>Filosofia de trabalho</h3>
           <dl class="principle-list">
             <div class="principle-item" data-stage="0" tabindex="0">
-              <dt>Especificar antes de implementar</dt>
-              <dd>Decisões arquiteturais e limites de domínio documentados evitam retrabalho e deixam o sistema auditável meses depois.</dd>
+              <dt>Entender o problema antes do código</dt>
+              <dd class="copy-business">Documentar as regras do negócio desde o início evita retrabalho e garante que o sistema resolva o que realmente importa.</dd>
+              <dd class="copy-tech">Decisões arquiteturais e limites de domínio documentados evitam retrabalho e deixam o sistema auditável meses depois.</dd>
             </div>
             <div class="principle-item" data-stage="1" tabindex="0">
-              <dt>Simplicidade que aguenta carga</dt>
-              <dd>Prefiro SQL explícito, binários enxutos, filas com outbox e logs estruturados a abstrações prematuras difíceis de depurar.</dd>
+              <dt>Simplicidade que aguenta crescimento</dt>
+              <dd class="copy-business">Sistemas diretos e bem organizados custam menos para manter, dão menos problemas e evoluem mais rápido.</dd>
+              <dd class="copy-tech">Prefiro SQL explícito, binários enxutos, filas com outbox e logs estruturados a abstrações prematuras difíceis de depurar.</dd>
             </div>
             <div class="principle-item" data-stage="2" tabindex="0">
-              <dt>Validar em ambiente real</dt>
-              <dd>Bancos isolados em containers, pipelines de teste reproduzíveis e modos seguros de rascunho antes de qualquer ação irreversível.</dd>
+              <dt>Testar em cenário real</dt>
+              <dd class="copy-business">Antes de emitir uma nota fiscal ou liberar uma atualização, o sistema simula e valida tudo em ambiente seguro.</dd>
+              <dd class="copy-tech">Bancos isolados em containers, pipelines de teste reproduzíveis e modos seguros de rascunho antes de qualquer ação irreversível.</dd>
             </div>
             <div class="principle-item" data-stage="3" tabindex="0">
-              <dt>Código claro para pessoas e agentes</dt>
-              <dd>Fronteiras bem definidas e baixo acoplamento aceleram o trabalho em equipe e tornam ferramentas de IA muito mais precisas.</dd>
+              <dt>Clareza para equipes e ferramentas</dt>
+              <dd class="copy-business">Código limpo significa que qualquer outro desenvolvedor da empresa consegue entender e evoluir o projeto sem depender de uma única pessoa.</dd>
+              <dd class="copy-tech">Fronteiras bem definidas e baixo acoplamento aceleram o trabalho em equipe e tornam ferramentas de IA muito mais precisas.</dd>
             </div>
           </dl>
         </div>
@@ -405,7 +565,10 @@
 
     <section id="competencias" class="section container">
       <h2>Stack &amp; Ambiente</h2>
-      <p class="section-intro">
+      <p class="section-intro copy-business">
+        As principais tecnologias que uso para construir servidores rápidos, aplicativos de celular, sites e automações — e o ambiente em que trabalho todos os dias.
+      </p>
+      <p class="section-intro copy-tech">
         Tecnologias aplicadas em produtos ativos, pesquisa científica e projetos públicos, junto ao ambiente em que trabalho diariamente.
       </p>
 
@@ -471,7 +634,10 @@
 
     <section id="contato" class="section container contact-section">
       <h2>Contato</h2>
-      <p class="lead">
+      <p class="lead copy-business">
+        Quer conversar sobre uma vaga, tirar uma ideia do papel ou automatizar processos da sua empresa? Mande uma mensagem direta por e-mail ou conecte-se no LinkedIn.
+      </p>
+      <p class="lead copy-tech">
         Disponível para conversar sobre oportunidades em backend, automação, produtos full-stack e engenharia com IA.
       </p>
 
@@ -506,7 +672,7 @@
 
           <div class="field">
             <label for="contact-subject">Assunto</label>
-            <input id="contact-subject" name="subject" type="text" required placeholder="Ex.: Oportunidade Backend ou projeto">
+            <input id="contact-subject" name="subject" type="text" required placeholder="Ex.: Oportunidade ou projeto sob medida">
           </div>
 
           <div class="field">
@@ -526,5 +692,38 @@
   <footer class="site-footer container">
     <p>Lucas Turuta — Portfólio estático hospedável em GitHub Pages.</p>
   </footer>
+
+  <dialog id="project-modal" class="project-modal" aria-labelledby="modal-title">
+    <div class="modal-shell">
+      <div class="modal-header">
+        <div>
+          <span id="modal-slug" class="repo-slug"></span>
+          <h3 id="modal-title"></h3>
+        </div>
+        <button type="button" id="modal-close" class="btn btn-secondary modal-close">Fechar</button>
+      </div>
+      <div class="modal-media">
+        <img id="modal-image" src="" alt="" width="640" height="360">
+      </div>
+      <div class="modal-body">
+        <div class="modal-block">
+          <h4>O problema que resolve</h4>
+          <p id="modal-problem"></p>
+        </div>
+        <div class="modal-block">
+          <h4>Como funciona na prática</h4>
+          <ol id="modal-steps" class="modal-steps"></ol>
+        </div>
+        <div class="modal-block">
+          <h4>Por baixo dos panos</h4>
+          <p id="modal-arch"></p>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <ul id="modal-tech" class="tech-list"></ul>
+        <div id="modal-cta"></div>
+      </div>
+    </div>
+  </dialog>
 </body>
 </html>
