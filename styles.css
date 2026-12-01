@@ -1,16 +1,16 @@
 :root {
-  --bg: #070B14;
-  --surface: #0E1525;
-  --surface-2: #151F35;
-  --input-bg: #0A101D;
-  --ink: #EDF2FA;
-  --ink-muted: #94A3B8;
-  --accent: #38BDF8;
-  --accent-hover: #7DD3FC;
-  --accent-ink: #041220;
-  --border: #1C2942;
-  --border-strong: #2B3F66;
-  --status: #22C55E;
+  --bg: #110F18;
+  --surface: #191624;
+  --surface-2: #221E31;
+  --input-bg: #14111D;
+  --ink: #F2EFFA;
+  --ink-muted: #A69EC0;
+  --accent: #C4B5FD;
+  --accent-hover: #DDD6FE;
+  --accent-ink: #130F21;
+  --border: #2A253C;
+  --border-strong: #3E3757;
+  --status: #4ADE80;
 
   --font-display: 'Bricolage Grotesque', system-ui, -apple-system, sans-serif;
   --font-body: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
@@ -97,7 +97,7 @@ a:hover {
   position: sticky;
   top: 0;
   z-index: 100;
-  background-color: rgba(7, 11, 20, 0.84);
+  background-color: rgba(17, 15, 24, 0.84);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border);
 }
@@ -205,7 +205,7 @@ a:hover {
   position: relative;
   overflow: clip;
   border-bottom: 1px solid var(--border);
-  background: radial-gradient(circle at 78% 44%, rgba(56, 189, 248, 0.08), transparent 52%);
+  background: radial-gradient(circle at 78% 44%, rgba(196, 181, 253, 0.1), transparent 52%);
 }
 
 .hero-canvas {
@@ -228,7 +228,7 @@ a:hover {
 .hero-content {
   max-width: 640px;
   padding: 1.5rem 1.75rem 1.5rem 0;
-  background: linear-gradient(90deg, rgba(7, 11, 20, 0.88) 0%, rgba(7, 11, 20, 0.72) 78%, rgba(7, 11, 20, 0) 100%);
+  background: linear-gradient(90deg, rgba(17, 15, 24, 0.88) 0%, rgba(17, 15, 24, 0.72) 78%, rgba(17, 15, 24, 0) 100%);
   border-radius: 12px;
   pointer-events: auto;
 }
@@ -239,7 +239,7 @@ a:hover {
   align-items: center;
   gap: 0.5rem;
   padding: 0.3rem 0.7rem;
-  background-color: rgba(14, 21, 37, 0.9);
+  background-color: rgba(25, 22, 36, 0.92);
   border: 1px solid var(--border-strong);
   border-radius: 6px;
   font-size: 0.85rem;
@@ -308,7 +308,7 @@ h4 {
 
 .hero-content .lead {
   max-width: 58ch;
-  color: #B4C2D6;
+  color: #C9C2DC;
 }
 
 .section-intro {
@@ -467,7 +467,7 @@ h4 {
   pointer-events: none;
   opacity: 0;
   transition: opacity 0.2s ease-out;
-  background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(56, 189, 248, 0.11), transparent 60%);
+  background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(196, 181, 253, 0.12), transparent 60%);
 }
 
 .featured-card:hover {
@@ -920,7 +920,7 @@ h4 {
 
   .hero-content {
     padding: 1.15rem;
-    background: rgba(7, 11, 20, 0.84);
+    background: rgba(17, 15, 24, 0.86);
     border: 1px solid var(--border);
   }
 
