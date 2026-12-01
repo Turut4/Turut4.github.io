@@ -1,78 +1,507 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portifólio Lucas Turuta</title>
-    <!-- css do projeto-->
-    <link rel="stylesheet" href="css/style.css">
-    <!--Ionicons-->
-    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
-    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
-    <!-- Dev Icons-->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
-
-    <!--Google fonts-->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Jersey+25&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lucas Turuta — Desenvolvedor Backend, Automação e Sistemas</title>
+  <meta name="description" content="Portfólio de Lucas Turuta (Turut4): sistemas backend em Go, Python e NestJS, aplicativos Flutter, automação com Playwright e visão computacional.">
+  <meta property="og:title" content="Lucas Turuta — Desenvolvedor Backend, Automação e Sistemas">
+  <meta property="og:description" content="Projetos reais como DENTISTOK, Garagem, Alternativa, ragas_bloom, lazy_auth e bento.com em Go, Python, TypeScript, Flutter e Linux.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/167714520?v=4">
+  <meta name="theme-color" content="#090D16">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23101726' stroke='%2338BDF8' stroke-width='2'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='28' fill='%23EBF0F7'%3ELT%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-    <main id="container">
-        <aside id="bio-container">
-            <h2>Lucas Turuta</h2>
-            <img id="bio-img"src="img/profile.jpg" alt="Lucas Turuta">
-            <p>Olá! Meu nome é  Lucas Turuta e sou <span class="highlight">Desenvolvedor FullStack.</span></p>
-            <p id="welcome-text">Seja bem-vindo!</p>
-            <ul id="social-container">
-                <li><a href="https://www.linkedin.com/in/lucas-turuta-6057802b1" target="_blank"><ion-icon name="logo-linkedin"></ion-icon></li></a>
-                <li><a href="https://www.instagram.com/lucas_turuta_/" target="_blank"><ion-icon name="logo-instagram"></ion-icon></li></a>
-           </ul>
-            <div id="email-container">
-                <ion-icon name="mail-outline"></ion-icon><a href="mailto:lcas.turuta@gmail.com">lcas.turuta@gmail.com</a>
-            </div>
-        </aside>
-        <section id="about-container">
-            <h1 id="name"><span class="highlight">Lucas Turuta</span></h1>
-            <p id="title">Desenvolvedor FullStack</p>
-            <p class="description">Bem-vindo ao meu portfólio online!  Sou um estudante entusiasta de <span class="highlight">Sistemas de Informação</span>, na Universidade Estadual de Goiás, com uma paixão ardente pela criação de soluções tecnológicas inovadoras. Meu objetivo é me tornar um desenvolvedor habilidoso, especializado em <span class="highlight">back-end </span>e <span class="highlight">fullstack</span>, capacitado para enfrentar desafios complexos no mundo da tecnologia.</p>
-            <p class="description">Com uma sólida formação acadêmica e uma mentalidade ávida por aprendizado contínuo, estou constantemente aprimorando minhas habilidades em linguagens de programação como <span class="highlight">Python e JavaScript, bem como em frameworks como Django e Node.js.</span>  Tenho um profundo interesse em arquitetura de software, design de sistemas escaláveis e segurança da informação.</p>
-            <p class="description">Neste portfólio, você encontrará uma seleção dos meus projetos mais recentes, que refletem minha capacidade de transformar conceitos abstratos em soluções práticas e funcionais. Estou sempre aberto a novas oportunidades de colaboração e aprendizado, então sinta-se à vontade para explorar meu trabalho e entrar em contato comigo para discutir como podemos trabalhar juntos em projetos empolgantes no futuro.</p>
-            <p class="thanking">Obrigado por visitar meu portfólio e por considerar minha jornada profissional. Estou ansioso para conectar com você e explorar as possibilidades infinitas que a tecnologia oferece.</p>
-            <a href="https://github.com/Turut4" target="_blank" id="btn-projects"><ion-icon name="share-social-outline"></ion-icon><span style="margin-left: 4px;">Ver Projetos</span> </a>
-            <h2 id="skills-sections-title">Minhas Skills</h2>
-            <p class="description">Conheça as tecnologias que domino:</p>
-            <div class="skills-container">
-                <div class="skill-box">
-                    <p>Front-end</p>
-                    <i class="devicon-html5-plain colored"></i>
-                    <i class="devicon-css3-plain colored"></i>
-                    <i class="devicon-javascript-plain colored"></i>
-                </div>
-                <div class="skill-box">
-                    <p>Back-end</p>
-                    <i class="devicon-python-plain colored"></i>
-                    <i class="devicon-nodejs-plain colored"></i>
-                </div>
-                <div class="skill-box">
-                    <p>Databases</p>
-                    <i class="devicon-mongodb-plain colored"></i>
-                </div>
-                <div class="skill-box">
-                    <p>Tools</p>
-                    <i class="devicon-git-plain colored"></i>
-                    <i class="devicon-github-plain colored"></i>
-                </div>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
+  <div class="layout">
+    <aside class="sidebar" aria-label="Identificação e navegação">
+      <div class="profile-card">
+        <img
+          class="avatar"
+          src="https://avatars.githubusercontent.com/u/167714520?v=4"
+          alt="Foto de perfil de Lucas Turuta"
+          width="72"
+          height="72"
+        >
+        <div class="profile-identity">
+          <p class="profile-name">Lucas Turuta</p>
+          <p class="profile-handle">@Turut4</p>
+        </div>
+      </div>
+
+      <p class="profile-role">
+        Desenvolvedor focado em backend, automação e infraestrutura Linux. Estudante de Sistemas de Informação no Brasil.
+      </p>
+
+      <p class="availability">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>Aberto a oportunidades</span>
+      </p>
+
+      <nav class="side-nav" aria-label="Seções da página">
+        <a href="#sobre" aria-current="location">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#competencias">Competências</a>
+        <a href="#ambiente">Ambiente</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <div class="side-links">
+        <a class="ext-link" href="https://github.com/Turut4" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="ext-link" href="https://www.linkedin.com/in/lucas-turuta" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="ext-link ext-link-mono" href="mailto:lucas_turuta@proton.me">lucas_turuta@proton.me</a>
+      </div>
+    </aside>
+
+    <main id="conteudo" class="main-content">
+      <section id="sobre" class="section hero">
+        <div class="hero-copy">
+          <h1>Sistemas backend, automação e produtos pensados para operar no mundo real.</h1>
+          <p class="lead">
+            Sou Lucas Turuta, estudante de Sistemas de Informação e pesquisador de Iniciação Científica em NLP e RAG. Construo APIs em Go e NestJS, aplicativos em Flutter, microserviços Python com OCR e automações web, unindo arquitetura limpa, bancos relacionais sólidos e execução previsível em Linux e Docker.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projetos">Explorar projetos</a>
+            <a class="btn btn-secondary" href="#contato">Enviar mensagem</a>
+          </div>
+        </div>
+
+        <div class="hero-stage" aria-hidden="true">
+          <div class="stack-3d-tilt" id="hero-stack-tilt">
+            <div class="stack-3d">
+              <div class="stack-layer stack-layer-base">
+                <span class="stack-layer-title">Infra &amp; Dados</span>
+                <ul class="stack-layer-items">
+                  <li>PostgreSQL 16</li>
+                  <li>Redis</li>
+                  <li>Docker</li>
+                  <li>Linux / NixOS</li>
+                </ul>
+              </div>
+              <div class="stack-layer stack-layer-mid">
+                <span class="stack-layer-title">Backend &amp; IA</span>
+                <ul class="stack-layer-items">
+                  <li>Go 1.26</li>
+                  <li>FastAPI</li>
+                  <li>NestJS</li>
+                  <li>OCR / RAG</li>
+                </ul>
+              </div>
+              <div class="stack-layer stack-layer-top">
+                <span class="stack-layer-title">Apps &amp; Automação</span>
+                <ul class="stack-layer-items">
+                  <li>Flutter</li>
+                  <li>Next.js / React</li>
+                  <li>HTMX</li>
+                  <li>Playwright</li>
+                </ul>
+              </div>
             </div>
-            
-        
-            
-        
-        
-        </section>
+          </div>
+        </div>
+      </section>
+
+      <section id="projetos" class="section">
+        <div class="section-head">
+          <div>
+            <h2>Projetos</h2>
+            <p class="section-intro">
+              Sistemas em desenvolvimento ativo e repositórios públicos em <a href="https://github.com/Turut4" target="_blank" rel="noopener noreferrer">github.com/Turut4</a>, organizados por impacto arquitetural.
+            </p>
+          </div>
+          <p id="project-count" class="project-count" aria-live="polite">8 projetos exibidos</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filtrar projetos por área">
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Todos</button>
+          <button type="button" class="filter-btn" data-filter="backend" aria-pressed="false">Backend &amp; Sistemas</button>
+          <button type="button" class="filter-btn" data-filter="ia" aria-pressed="false">IA &amp; Automação</button>
+          <button type="button" class="filter-btn" data-filter="fullstack" aria-pressed="false">Full-Stack &amp; Mobile</button>
+        </div>
+
+        <div class="project-layer" data-layer="featured">
+          <h3 class="layer-title">Em destaque</h3>
+          <div class="featured-grid">
+            <article class="featured-card" data-categories="backend fullstack">
+              <div class="project-meta">
+                <span class="repo-slug">dentistok</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h4>DENTISTOK</h4>
+              <p class="project-summary">
+                Plataforma B2B e gestão de estoque para consultórios odontológicos, cobrindo scanner de produtos, listas de compras, cotações e pedidos.
+              </p>
+              <dl class="decision-list">
+                <div>
+                  <dt>Backend</dt>
+                  <dd>API HTTP em Go 1.26 (chi/v5, pgx/v5, zap, golang-migrate), PostgreSQL 16 com extensão pg_trgm, autenticação JWT e homologação isolada em Docker.</dd>
+                </div>
+                <div>
+                  <dt>Mobile &amp; Web</dt>
+                  <dd>App Flutter (Android/iOS) com leitura offline de snapshots e confirmação síncrona na API, além de landing page Vite/React servida pelo backend.</dd>
+                </div>
+              </dl>
+              <div class="project-footer">
+                <ul class="tech-list" aria-label="Tecnologias utilizadas">
+                  <li>Go 1.26</li>
+                  <li>PostgreSQL 16</li>
+                  <li>Flutter</li>
+                  <li>React</li>
+                  <li>Docker</li>
+                  <li>JWT</li>
+                </ul>
+                <span class="repo-status">Produto em desenvolvimento</span>
+              </div>
+            </article>
+
+            <article class="featured-card" data-categories="backend ia fullstack">
+              <div class="project-meta">
+                <span class="repo-slug">garagem</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h4>Garagem</h4>
+              <p class="project-summary">
+                Sistema completo de estoque, catálogo público server-side, atendimento via WhatsApp e classificação de veículos por foto para loja automotiva.
+              </p>
+              <dl class="decision-list">
+                <div>
+                  <dt>Core &amp; WhatsApp</dt>
+                  <dd>API em Go (chi, pgx, argon2id, JWT + refresh rotativo), webhook assinado HMAC da WhatsApp Cloud API com inbox no app Flutter e entrega via outbox/worker.</dd>
+                </div>
+                <div>
+                  <dt>Visão computacional</dt>
+                  <dd>Microserviço Python (FastAPI) que classifica fotos de veículos com LLM multimodal e lê placas localmente via RapidOCR/ONNX em jobs assíncronos.</dd>
+                </div>
+              </dl>
+              <div class="project-footer">
+                <ul class="tech-list" aria-label="Tecnologias utilizadas">
+                  <li>Go</li>
+                  <li>Flutter</li>
+                  <li>Python</li>
+                  <li>FastAPI</li>
+                  <li>RapidOCR</li>
+                  <li>PostgreSQL</li>
+                  <li>WhatsApp API</li>
+                </ul>
+                <span class="repo-status">Projeto privado</span>
+              </div>
+            </article>
+
+            <article class="featured-card" data-categories="backend fullstack">
+              <div class="project-meta">
+                <span class="repo-slug">alternativa</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h4>Alternativa</h4>
+              <p class="project-summary">
+                Núcleo SaaS multi-tenant para pequenos e médios negócios com monorepo pnpm, três processos (API, worker e web) e módulos de segmento desacoplados.
+              </p>
+              <dl class="decision-list">
+                <div>
+                  <dt>Arquitetura</dt>
+                  <dd>Monorepo TypeScript com pacotes @alternativa/core e módulos verticais, NestJS 11 na API, Next.js 15 + React 19 no web, Zod, Redis (ioredis) e rate limit por tenant.</dd>
+                </div>
+                <div>
+                  <dt>Qualidade</dt>
+                  <dd>Migrações com Drizzle Kit e testes automatizados com Vitest, Supertest e Testcontainers em Docker.</dd>
+                </div>
+              </dl>
+              <div class="project-footer">
+                <ul class="tech-list" aria-label="Tecnologias utilizadas">
+                  <li>TypeScript</li>
+                  <li>NestJS 11</li>
+                  <li>Next.js 15</li>
+                  <li>PostgreSQL</li>
+                  <li>Redis</li>
+                  <li>Drizzle</li>
+                  <li>Testcontainers</li>
+                </ul>
+                <span class="repo-status">Projeto privado</span>
+              </div>
+            </article>
+
+            <article class="featured-card" data-categories="ia">
+              <div class="project-meta">
+                <span class="repo-slug">Turut4/ragas_bloom</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h4>ragas_bloom</h4>
+              <p class="project-summary">
+                Projeto de Iniciação Científica com esteira de NLP e IA Generativa em Clean Architecture para classificar e avaliar questões históricas do ENADE (2011–2021).
+              </p>
+              <dl class="decision-list">
+                <div>
+                  <dt>Arquitetura</dt>
+                  <dd>Separação estrita entre entidades de domínio puras, casos de uso, adaptadores (LangChain, Ragas, pdfplumber) e interface CLI.</dd>
+                </div>
+                <div>
+                  <dt>Avaliação</dt>
+                  <dd>Classificação cognitiva pela Taxonomia de Bloom revisada e simulação RAG avaliada por Faithfulness, Answer Relevance e Context Precision com contingência heurística.</dd>
+                </div>
+              </dl>
+              <div class="project-footer">
+                <ul class="tech-list" aria-label="Tecnologias utilizadas">
+                  <li>Python</li>
+                  <li>Clean Architecture</li>
+                  <li>LangChain</li>
+                  <li>Ragas</li>
+                  <li>RAG</li>
+                  <li>NLP</li>
+                </ul>
+                <a class="repo-link" href="https://github.com/Turut4/ragas_bloom" target="_blank" rel="noopener noreferrer">Repositório</a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="project-layer" data-layer="selected">
+          <h3 class="layer-title">Selecionados</h3>
+          <div class="spec-list">
+            <article class="spec-row" data-categories="backend">
+              <div class="spec-head">
+                <span class="repo-slug">Turut4/lazy_auth</span>
+                <span class="project-year">2025–2026</span>
+              </div>
+              <div class="spec-body">
+                <h4><a href="https://github.com/Turut4/lazy_auth" target="_blank" rel="noopener noreferrer">lazy_auth</a></h4>
+                <p>
+                  Microserviço de autenticação em Go com tokens JWT assimétricos (RS256), roteamento Chi, PostgreSQL, logs estruturados com Zap, suporte a CORS e middlewares de resiliência em Docker Compose.
+                </p>
+                <ul class="tech-list" aria-label="Tecnologias utilizadas">
+                  <li>Go</li>
+                  <li>Chi</li>
+                  <li>JWT RS256</li>
+                  <li>PostgreSQL</li>
+                  <li>Zap</li>
+                  <li>Docker</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="spec-row" data-categories="backend ia fullstack">
+              <div class="spec-head">
+                <span class="repo-slug">Turut4/GradeFlow</span>
+                <span class="project-year">2025</span>
+              </div>
+              <div class="spec-body">
+                <h4><a href="https://github.com/Turut4/GradeFlow" target="_blank" rel="noopener noreferrer">GradeFlow</a></h4>
+                <p>
+                  Plataforma SaaS para correção automatizada de provas escolares com pré-processamento OpenCV, OCR (Tesseract / Cloud Vision) e lançamento no SIAP. API em Go, microserviço OCR em Python (FastAPI), interface React + TypeScript, PostgreSQL, Redis e Docker.
+                </p>
+                <ul class="tech-list" aria-label="Tecnologias utilizadas">
+                  <li>Go</li>
+                  <li>Python</li>
+                  <li>TypeScript</li>
+                  <li>React</li>
+                  <li>PostgreSQL</li>
+                  <li>Redis</li>
+                  <li>Docker</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="spec-row" data-categories="ia">
+              <div class="spec-head">
+                <span class="repo-slug">auto-centi</span>
+                <span class="project-year">2026 (privado)</span>
+              </div>
+              <div class="spec-body">
+                <h4>Auto-Centi</h4>
+                <p>
+                  Automação em Python 3.13 e Playwright para emissão de Notas Fiscais de Serviço Avulsas (NFSA-e), consulta de histórico e download automático de guias tributárias (DAM) em portal municipal, com modo rascunho seguro por padrão antes da transmissão oficial.
+                </p>
+                <ul class="tech-list" aria-label="Tecnologias utilizadas">
+                  <li>Python 3.13</li>
+                  <li>Playwright</li>
+                  <li>CLI</li>
+                  <li>uv</li>
+                  <li>Automação Web</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="spec-row" data-categories="backend fullstack">
+              <div class="spec-head">
+                <span class="repo-slug">Turut4/bento.com</span>
+                <span class="project-year">2026</span>
+              </div>
+              <div class="spec-body">
+                <h4><a href="https://github.com/Turut4/bento.com" target="_blank" rel="noopener noreferrer">bento.com</a></h4>
+                <p>
+                  Aplicação web e API REST de receitas construída na stack GOTH (Go templates, HTMX e TailwindCSS) com roteamento Chi, PostgreSQL, logs estruturados com Zap, seeds via Makefile e live reload com Air.
+                </p>
+                <ul class="tech-list" aria-label="Tecnologias utilizadas">
+                  <li>Go</li>
+                  <li>HTMX</li>
+                  <li>TailwindCSS</li>
+                  <li>PostgreSQL</li>
+                  <li>Chi</li>
+                  <li>Docker</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="project-layer compact-layer">
+          <h3 class="layer-title">Outros repositórios</h3>
+          <ul class="archive-list">
+            <li>
+              <a class="repo-slug" href="https://github.com/Turut4/chronos-todo" target="_blank" rel="noopener noreferrer">chronos-todo</a>
+              <span>Gerenciador de tarefas em interface de terminal (TUI) escrito em Rust para uso direto no teclado.</span>
+            </li>
+            <li>
+              <a class="repo-slug" href="https://github.com/Turut4/crate" target="_blank" rel="noopener noreferrer">crate</a>
+              <span>Aplicativo mobile de inventário e estoque em Flutter com persistência local em Isar Database e Provider.</span>
+            </li>
+            <li>
+              <a class="repo-slug" href="https://github.com/Turut4/ecommerce-fullstack-compass" target="_blank" rel="noopener noreferrer">ecommerce-fullstack-compass</a>
+              <span>E-commerce full-stack com API NestJS, frontend React + Vite, PostgreSQL e Docker Compose.</span>
+            </li>
+            <li>
+              <a class="repo-slug" href="https://github.com/Turut4/prova_programacao_web" target="_blank" rel="noopener noreferrer">prova_programacao_web</a>
+              <span>Sistema web de gestão de clientes em ASP.NET Core MVC (C#) com autenticação por cookies e validação de CPF/CNPJ.</span>
+            </li>
+            <li>
+              <a class="repo-slug" href="https://github.com/Turut4/RoboSumo" target="_blank" rel="noopener noreferrer">RoboSumo</a>
+              <span>Firmware embarcado em C++ (Arduino) para robô de sumô autônomo com sensores ultrassônico e infravermelho.</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="competencias" class="section">
+        <h2>Competências</h2>
+        <p class="section-intro">
+          Tecnologias utilizadas em produtos em desenvolvimento, pesquisa acadêmica e projetos no GitHub.
+        </p>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Backend &amp; Arquitetura</h3>
+            <ul>
+              <li>Go 1.26 (Chi, pgx, Zap, JWT / Argon2id)</li>
+              <li>Python (FastAPI, LangChain, Clean Architecture)</li>
+              <li>TypeScript &amp; NestJS 11</li>
+              <li>C# (ASP.NET Core MVC)</li>
+              <li>PostgreSQL 16 (pg_trgm, migrations)</li>
+              <li>Redis &amp; Workers (outbox, filas)</li>
+              <li>APIs REST &amp; Webhooks HMAC</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>IA, Automação &amp; Infra</h3>
+            <ul>
+              <li>Linux &amp; NixOS (Wayland / Niri)</li>
+              <li>Docker, Docker Compose &amp; Testcontainers</li>
+              <li>Playwright &amp; Automação Web</li>
+              <li>RapidOCR / ONNX</li>
+              <li>RAG &amp; Ragas</li>
+              <li>Git, GitHub &amp; Makefile</li>
+              <li>Rust (CLI / TUI) &amp; Self-hosting</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Frontend, Mobile &amp; Hardware</h3>
+            <ul>
+              <li>Flutter &amp; Dart (offline snapshots, Isar, testes)</li>
+              <li>React 19, Next.js 15 &amp; Vite</li>
+              <li>HTMX &amp; TailwindCSS</li>
+              <li>HTML &amp; CSS</li>
+              <li>C++ &amp; Arduino</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="ambiente" class="section">
+        <h2>Ambiente &amp; forma de trabalhar</h2>
+        <p class="section-intro">
+          Ferramentas e hábitos que sustentam meu fluxo diário de engenharia, pesquisa e infraestrutura.
+        </p>
+        <dl class="env-table">
+          <div class="env-row">
+            <dt>Sistema operacional</dt>
+            <dd>Linux e NixOS no dia a dia, rodando sobre Wayland com o gerenciador de janelas Niri (scrollable tiling).</dd>
+          </div>
+          <div class="env-row">
+            <dt>Editor &amp; terminal</dt>
+            <dd>Neovim como editor principal para código, documentação e automações, apoiado pelo VS Code quando necessário.</dd>
+          </div>
+          <div class="env-row">
+            <dt>Containers &amp; testes</dt>
+            <dd>Docker para bancos isolados, Testcontainers e homologação local, além de laboratório próprio voltado a homelab e self-hosting.</dd>
+          </div>
+          <div class="env-row">
+            <dt>Formação &amp; prática</dt>
+            <dd>Graduação em Sistemas de Informação, Iniciação Científica em NLP/RAG e prática contínua de algoritmos e estruturas de dados em Rust, Go e Python.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="contato" class="section contact-section">
+        <h2>Contato</h2>
+        <p class="lead">
+          Disponível para conversar sobre oportunidades em backend, automação, produtos full-stack e projetos técnicos.
+        </p>
+
+        <div class="contact-layout">
+          <div class="contact-direct">
+            <div class="email-box">
+              <span class="email-label">E-mail direto</span>
+              <a class="email-address" href="mailto:lucas_turuta@proton.me">lucas_turuta@proton.me</a>
+              <div class="email-actions">
+                <button type="button" id="copy-email-btn" class="btn btn-secondary">Copiar e-mail</button>
+                <span id="copy-status" class="inline-status" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="contact-links">
+              <a class="btn btn-secondary" href="https://www.linkedin.com/in/lucas-turuta" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a class="btn btn-secondary" href="https://github.com/Turut4" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </div>
+
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="contact-name">Nome</label>
+                <input id="contact-name" name="name" type="text" required autocomplete="name" placeholder="Seu nome">
+              </div>
+              <div class="field">
+                <label for="contact-email">Seu e-mail</label>
+                <input id="contact-email" name="email" type="email" required autocomplete="email" placeholder="voce@empresa.com">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="contact-subject">Assunto</label>
+              <input id="contact-subject" name="subject" type="text" required placeholder="Ex.: Oportunidade Backend ou projeto">
+            </div>
+
+            <div class="field">
+              <label for="contact-message">Mensagem</label>
+              <textarea id="contact-message" name="message" rows="4" required placeholder="Conte brevemente sobre a vaga, projeto ou dúvida."></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Abrir no cliente de e-mail</button>
+              <p id="form-status" class="form-status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <p>Lucas Turuta — Portfólio estático hospedável em GitHub Pages.</p>
+      </footer>
     </main>
+  </div>
 </body>
 </html>
